@@ -7,6 +7,7 @@
   <meta name="description" content="からだを動かす。記憶が動き出す。MemoFitは、運動前後の記憶テストに取り組むトレーニングアプリです。">
   <title>MemoFit — からだと、記憶のウォームアップ。</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&amp;family=Saira:wght@100..900&amp;display=swap">
   <link rel="stylesheet" href="app.css">
   <!-- AIライブラリは運動開始時に読み込み、UIの起動を待たせません。 -->
   <script defer src="palm-detector.js"></script>
@@ -46,7 +47,7 @@
     </section>
     <section id="setupScreen" class="screen hidden" aria-labelledby="setupTitle">
       <div class="pageContent setupContent"><div class="sectionHeading reveal"><span class="eyebrow">READY WHEN YOU ARE / 03</span><h1 id="setupTitle">準備は、いいですか？</h1><p>Let's warm up your memory.</p></div>
-        <div class="setupGrid reveal"><div class="testPreview"><span class="eyebrow">NUMBER MEMORY TEST</span><div class="previewDigits" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div><h2>数字を覚えるテスト</h2><p>20桁の数字を15秒間で記憶して、<br>同じ順番で入力します。</p><span class="miniTag">運動の前と後に、1回ずつ。</span></div><div class="profileFields"><p class="fieldIntro">身体情報 <span>任意 / Optional</span></p><div class="formGroup"><label for="heightInput">身長 <span>Height</span></label><div class="unitInput"><input id="heightInput" type="number" min="50" max="250" step="0.1" placeholder="170" inputmode="decimal"><span>cm</span></div></div><div class="formGroup"><label for="weightInput">体重 <span>Weight</span></label><div class="unitInput"><input id="weightInput" type="number" min="10" max="300" step="0.1" placeholder="60" inputmode="decimal"><span>kg</span></div></div><p class="smallNote">周囲に十分なスペースを確保してください。<br>運動ではカメラを使用します。<br>入力内容と結果は、このブラウザに保存されます。</p></div></div>
+        <div class="setupGrid reveal"><div class="testPreview"><span class="eyebrow">NUMBER MEMORY TEST</span><div class="previewDigits" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div><div class="testPreviewHeading"><h2>数字を覚えるテスト</h2><span class="upcomingTest">新たなテスト近日登場</span></div><p>20桁の数字を15秒間で記憶して、<br>同じ順番で入力します。</p><span class="miniTag">運動の前と後に、1回ずつ。</span></div><div class="profileFields"><p class="fieldIntro">身体情報 <span>任意 / Optional</span></p><div class="formGroup"><label for="heightInput">身長 <span>Height</span></label><div class="unitInput"><input id="heightInput" type="number" min="50" max="250" step="0.1" placeholder="170" inputmode="decimal"><span>cm</span></div></div><div class="formGroup"><label for="weightInput">体重 <span>Weight</span></label><div class="unitInput"><input id="weightInput" type="number" min="10" max="300" step="0.1" placeholder="60" inputmode="decimal"><span>kg</span></div></div><p class="smallNote">周囲に十分なスペースを確保してください。<br>運動ではカメラを使用します。<br>入力内容と結果は、このブラウザに保存されます。</p></div></div>
         <section class="sessionSettings reveal" aria-labelledby="settingsTitle">
           <div class="settingsHeading"><div><span class="eyebrow">YOUR SESSION, YOUR WAY</span><h2 id="settingsTitle">コース・表示設定</h2></div><p>自分に合ったメニューを選ぼう。</p></div>
           <div class="settingsGrid">
